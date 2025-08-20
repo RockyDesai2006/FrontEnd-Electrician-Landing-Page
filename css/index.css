@@ -1,0 +1,143 @@
+.rocky-d-flex{
+    display: flex;
+    align-items: center; /* Vertically aligns all children */
+    gap: 10px; /* Optional: space between logo and text */
+}
+
+.rocky-text-bold{
+    font-weight: bold;
+}
+
+.rocky-font-size-10 {
+    font-size: 10px;
+}
+
+.rocky-font-size-50 {
+    font-size: 50px;
+}
+
+.rocky-font-size-100 {
+    font-size: 100px;
+}
+
+.rocky-form-card-style-1 {
+  z-index: 1;
+  grid-column-gap: 32px;
+  grid-row-gap: 32px;
+  background-color: #FF7F50;
+  border-radius: 16px;
+  flex-flow: column;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+  max-width: 496px;
+  padding: 32px;
+  display: flex;
+  position: relative;
+}
+
+.rocky-form-card-style-1::selection{
+    background-color:white;
+    
+}
+
+.color-black{
+    color: #000000 !important;
+}
+
+::selection{
+    background-color: #FF7F50;
+}
+
+::placeholder{
+    color: #00000050 !important;
+}
+
+.lazy-load {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    transition-delay: 0.08s;
+}
+
+.lazy-load.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.lazy-load-right{
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    transition-delay: 0.08s;
+}
+
+.lazy-load-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.lazy-load-left{
+    opacity: 0;
+    transform: translateX(100px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    transition-delay: 0.08s;
+}
+
+.lazy-load-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.bg-glow {
+    position: fixed;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #FF7F50, #ffffff);
+    filter: blur(10px);
+    z-index: -9999;
+    pointer-events: none;
+    opacity: 0.6;
+    animation: float 6s ease-in-out infinite;
+}
+
+.bg-glow-1 {
+    top: 30%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.bg-glow-2 {
+    top: 70%;
+    left: 50%;
+    animation-delay: 2s;
+}
+
+.bg-glow-3 {
+    top: 110%;
+    left: 90%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) translateY(0px);
+    }
+    50% {
+        opacity: 100;
+        transform: translate(-50%, -50%) translateY(-200px);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) translateY(0px);
+    }
+}
+
+.section-subtitle{
+    color: #000000 !important;
+    font-size: 25px !important;
+    font-weight: bold;
+    text-wrap-mode:nowrap;
+}
